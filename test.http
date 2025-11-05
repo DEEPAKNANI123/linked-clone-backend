@@ -1,0 +1,31 @@
+### Signup user
+POST http://localhost:5000/api/auth/signup
+Content-Type: application/json
+
+{
+  "name": "Test",
+  "email": "a@b.com",
+  "password": "123456"
+}
+
+### Login user
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "a@b.com",
+  "password": "123456"
+}
+
+### Create a post
+POST http://localhost:5000/api/posts
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGIyN2VhNGMyZWUyNzQ2OWEwOTM3MCIsImlhdCI6MTc2MjMzODc5NCwiZXhwIjoxNzYyOTQzNTk0fQ.YFeKTSdwZ2ExTRk6X-ufoK1Bn3yDEdZZr_1Ub1v23X4
+
+{
+  "text": "Hello world!"
+}
+
+### Get All Posts
+GET http://localhost:5000/api/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MGIyN2VhNGMyZWUyNzQ2OWEwOTM3MCIsImlhdCI6MTc2MjMzODc5NCwiZXhwIjoxNzYyOTQzNTk0fQ.YFeKTSdwZ2ExTRk6X-ufoK1Bn3yDEdZZr_1Ub1v23X4
